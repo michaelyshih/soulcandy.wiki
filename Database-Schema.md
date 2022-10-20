@@ -1,5 +1,5 @@
 
-## [users]()
+## [users]
 ***
 column name | data type | details
 -- | -- | --
@@ -11,7 +11,44 @@ session_token | string | not null, indexed, unique
 created_at | datetime | not null
 updated_at | datetime | not null
 
-
+*index on username, unique: true
+*index on email, unique: true
+*index on session_token, unique: true
+*has_many chirps
+*has_many likes
 ***
 
-reviews 
+## [carts]
+***
+column name | data type | details
+-- | -- | --
+id | integer | not null, primary key
+user_id| integer | not null, foreign_key
+product_id | integer | not null, foreign_key
+amount| integer |
+created_at | datetime | not null
+updated_at | datetime | not null
+
+*foreign key on user_id
+*foreign key on product_id
+*belongs_to users
+*belongs to products
+***
+
+## [products]
+***
+column name | data type | details
+-- | -- | --
+id | integer | not null, primary key
+name | integer | not null, foreign_key
+price  | float | not null
+color | string | not null
+details | string | not null
+created_at | datetime | not null
+updated_at | datetime | not null
+
+*foreign key on user_id
+*foreign key on product_id
+*belongs_to users
+*belongs to products
+***
