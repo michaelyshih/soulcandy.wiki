@@ -17,7 +17,7 @@ column name | data type | details
 * `has_many carts`
 ***
 
-## Carts
+## `Carts`
 ***
 column name | data type | details
 -- | -- | --
@@ -28,10 +28,10 @@ column name | data type | details
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
-* foreign key on user_id
-* foreign key on product_id
-* belongs_to users
-* belongs_to products
+* foreign key on `user_id`
+* foreign key on `product_id`
+* `belongs_to users`
+* `belongs_to products`
 ***
 
 ## Products
@@ -39,15 +39,14 @@ column name | data type | details
 column name | data type | details
 -- | -- | --
 `id` | integer | not null, primary key
-`name` | integer | not null, foreign_key
+`name` | integer | not null
 `price`  | float | not null
 `color` | string | not null
 `details` | string | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
-* foreign key on user_id
-* foreign key on product_id
+* 
 * belongs_to users
 * belongs to products
 ***
