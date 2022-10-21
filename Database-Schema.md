@@ -17,7 +17,7 @@ column name | data type | details
 * `has_many carts`
 ***
 
-## `Carts`
+## `CartItems`
 ***
 column name | data type | details
 -- | -- | --
