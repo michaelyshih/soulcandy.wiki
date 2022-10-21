@@ -1,5 +1,5 @@
 
-## `Users`
+## `users`
 ***
 column name | data type | details
 -- | -- | --
@@ -17,7 +17,7 @@ column name | data type | details
 * `has_many carts`
 ***
 
-## `CartItems`
+## `cart_item`
 ***
 column name | data type | details
 -- | -- | --
@@ -34,7 +34,7 @@ column name | data type | details
 * `belongs_to products`
 ***
 
-## `Products`
+## `products`
 ***
 column name | data type | details
 -- | -- | --
@@ -50,7 +50,7 @@ column name | data type | details
 * has_many categories
 ***
 
-## `Reviews`
+## `reviews`
 ***
 column name | data type | details
 -- | -- | --
@@ -70,7 +70,7 @@ column name | data type | details
 * `belongs to products`
 ***
 
-## `Category`
+## `category`
 ***
 column name | data type | details
 -- | -- | --
