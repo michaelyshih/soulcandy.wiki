@@ -10,7 +10,6 @@
             id: 1,
             email: "candy2@skull2.com",
             name: "First2 Last2",
-        }
         },
     cart: {
         1: {
