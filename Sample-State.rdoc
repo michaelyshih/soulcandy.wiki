@@ -11,7 +11,7 @@
             email: "candy2@skull2.com",
             name: "First2 Last2",
         },
-    cart: {
+    cartItems: {
         1: {
             userId: 1,
             productId: 1,
