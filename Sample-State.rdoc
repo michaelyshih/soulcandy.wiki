@@ -32,8 +32,8 @@
         },
         2: {
             id: 2, 
-            name: "indy-anc-wireless-earbuds"
-            price: "129.99"
+            name: "indy-anc-wireless-earbuds",
+            price: "129.99",
             details: "Loaded with top tech." 
         }
     },
@@ -42,7 +42,7 @@
             id:1,
             name: "True Wireless",
             productId: 1
-        }
+        },
         2:{
             id:2,
             name: "True Wireless",
