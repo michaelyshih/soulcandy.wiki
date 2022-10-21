@@ -56,12 +56,14 @@ column name | data type | details
 -- | -- | --
 `id` | integer | not null, primary key
 `name` | integer | not null
-`price`  | float | not null
+`body` | text | not null
+`rating` | integer | not null 
 `product_id` | integer | not null, foreign_key
 `user_id` | integer | not null, foreign_key
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
+* rating between min:1 max:5
 * foreign key `user_id`
 * foreign key `product_id`
 * `belongs_to users`
