@@ -4,7 +4,7 @@ Welcome to the soulcandy wiki!
 
 [SoulCandy Heroku]() (doesn't work yet)
 
-+ [MVP list](mvp-list)
++ [Feature list](feature-list)
 + [Schema](schema)
 + [Routes](routes)
 + [Sample State](sample-state)
