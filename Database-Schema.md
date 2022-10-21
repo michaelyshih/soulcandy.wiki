@@ -34,19 +34,50 @@ column name | data type | details
 * `belongs_to products`
 ***
 
-## Products
+## `Products`
 ***
 column name | data type | details
 -- | -- | --
 `id` | integer | not null, primary key
 `name` | integer | not null
 `price`  | float | not null
-`color` | string | not null
 `details` | string | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
-* 
-* belongs_to users
-* belongs to products
+* has_many reviews
+* has_many carts
+* has_many categories
+***
+
+## `Reviews`
+***
+column name | data type | details
+-- | -- | --
+`id` | integer | not null, primary key
+`name` | integer | not null
+`price`  | float | not null
+`product_id` | integer | not null, foreign_key
+`user_id` | integer | not null, foreign_key
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
+
+* foreign key `user_id`
+* foreign key `product_id`
+* `belongs_to users`
+* `belongs to products`
+***
+
+## `Category`
+***
+column name | data type | details
+-- | -- | --
+`id` | integer | not null, primary key
+`name` | integer | not null
+`product_id` | integer | not null, foreign_key
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
+
+* foreign key `product_id`
+* `belongs_to products`
 ***
