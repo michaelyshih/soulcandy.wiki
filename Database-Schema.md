@@ -1,5 +1,5 @@
 
-## [users]
+## Users
 ***
 column name | data type | details
 -- | -- | --
@@ -18,7 +18,7 @@ updated_at | datetime | not null
 *has_many likes
 ***
 
-## [carts]
+## Carts
 ***
 column name | data type | details
 -- | -- | --
@@ -35,7 +35,7 @@ updated_at | datetime | not null
 *belongs to products
 ***
 
-## [products]
+## Products
 ***
 column name | data type | details
 -- | -- | --
