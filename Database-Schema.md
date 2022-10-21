@@ -70,7 +70,7 @@ column name | data type | details
 * `belongs to products`
 ***
 
-## `category`
+## `categories`
 ***
 column name | data type | details
 -- | -- | --
