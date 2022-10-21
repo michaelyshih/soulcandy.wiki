@@ -14,25 +14,24 @@ updated_at | datetime | not null
 * index on username, unique: true
 * index on email, unique: true
 * index on session_token, unique: true
-* has_many chirps
-* has_many likes
+* has_many carts
 ***
 
 ## Carts
 ***
 column name | data type | details
 -- | -- | --
-id | integer | not null, primary key
-user_id| integer | not null, foreign_key
-product_id | integer | not null, foreign_key
-amount| integer |
-created_at | datetime | not null
-updated_at | datetime | not null
+`id` | integer | not null, primary key
+`user_id` | integer | not null, foreign_key
+`product_id` | integer | not null, foreign_key
+`amount` | integer |
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
 
 * foreign key on user_id
 * foreign key on product_id
 * belongs_to users
-* belongs to products
+* belongs_to products
 ***
 
 ## Products
