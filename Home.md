@@ -5,7 +5,7 @@ Welcome to the soulcandy wiki!
 [SoulCandy Heroku]() (doesn't work yet)
 
 + [Feature list](feature-list)
-+ [Schema](schema)
++ [Database Schema](database-schema)
 + [Routes](routes)
 + [Sample State](sample-state)
 + [Component Hierarchy](component-hierarchy)
