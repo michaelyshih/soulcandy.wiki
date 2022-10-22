@@ -8,5 +8,5 @@ Welcome to the soulcandy wiki!
 + [Database Schema](database-schema)
 + [Backend Routes](backend-routes)
 + [Sample State](sample-state)
-+ [Component Hierarchy](component-hierarchy)
++ [Frontend Routes and Components](Frontend-Routes-and-Components)
 + [wireframe](wireframe)
