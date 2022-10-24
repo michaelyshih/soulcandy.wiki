@@ -46,8 +46,8 @@
         },
         2:{
             id:2,
-            name: "True Wireless",
-            productId: 3
+            name: "Earbuds",
+            productId: 1
         }
     }
     reviews: {
