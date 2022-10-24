@@ -1,9 +1,7 @@
 ## Backend Routes
-***
 ### HTML
-***
 ### API Endpoints
-***
+
 `users`
 * `GET /api/users` - return the user info and/ or cart information 
 * `POST /api/users` - sign up users
