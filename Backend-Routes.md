@@ -11,7 +11,7 @@
 ### `products` 
 * `GET /api/products/:id` - getting specific information on a specific product 
 * `GET /api/products` - getting specific information on all products by category
-### `cartItems`
+### `cart_items`
 * `GET /api/cartItems` - getting all items in the cart 
 * `POST /api/cartItems` - adding items into the cart  
 * `DELETE /api/cartItems/:id` - removing items from cart
