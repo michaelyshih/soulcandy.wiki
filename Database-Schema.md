@@ -46,8 +46,9 @@ column name | data type | details
 `updated_at` | datetime | not null
 
 * has_many reviews
-* has_many carts
-* has_many categories
+* has_many carts 
+* has_many product_category
+* has_many categories through product_category
 ***
 
 ## `reviews`
@@ -70,16 +71,31 @@ column name | data type | details
 * `belongs to products`
 ***
 
+## `product_categories`
+***
+column name | data type | details
+-- | -- | --
+`id` | integer | not null, primary key
+`product_id` | integer | not null, foreign_key
+`category_id` | integer | not null, foreign_key
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
+
+* foreign key `product_id`
+* foreign key `category_id`
+***
+
+
 ## `categories`
 ***
 column name | data type | details
 -- | -- | --
 `id` | integer | not null, primary key
 `name` | integer | not null
-`product_id` | integer | not null, foreign_key
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
-* foreign key `product_id`
+* has_many product_category
+* has_many products through product category
 * `belongs_to products`
 ***
