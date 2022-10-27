@@ -1,6 +1,6 @@
 
 ## `users`
-***
+
 column name | data type | details
 -- | -- | --
 `id` | integer | not null, primary key
@@ -18,7 +18,7 @@ column name | data type | details
 ***
 
 ## `cart_items`
-***
+
 column name | data type | details
 -- | -- | --
 `id` | integer | not null, primary key
@@ -35,7 +35,7 @@ column name | data type | details
 ***
 
 ## `products`
-***
+
 column name | data type | details
 -- | -- | --
 `id` | integer | not null, primary key
@@ -52,7 +52,7 @@ column name | data type | details
 ***
 
 ## `reviews`
-***
+
 column name | data type | details
 -- | -- | --
 `id` | integer | not null, primary key
@@ -72,7 +72,7 @@ column name | data type | details
 ***
 
 ## `product_categories`
-***
+
 column name | data type | details
 -- | -- | --
 `id` | integer | not null, primary key
@@ -87,7 +87,7 @@ column name | data type | details
 
 
 ## `categories`
-***
+
 column name | data type | details
 -- | -- | --
 `id` | integer | not null, primary key
