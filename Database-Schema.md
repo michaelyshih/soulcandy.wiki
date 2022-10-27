@@ -15,7 +15,7 @@ column name | data type | details
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 * `has_many carts`
-***
+
 
 ## `cart_items`
 
@@ -32,7 +32,7 @@ column name | data type | details
 * foreign key on `product_id`
 * `belongs_to users`
 * `belongs_to products`
-***
+
 
 ## `products`
 
@@ -49,7 +49,7 @@ column name | data type | details
 * has_many carts 
 * has_many product_category
 * has_many categories through product_category
-***
+
 
 ## `reviews`
 
@@ -69,7 +69,7 @@ column name | data type | details
 * foreign key `product_id`
 * `belongs_to users`
 * `belongs to products`
-***
+
 
 ## `product_categories`
 
@@ -83,7 +83,7 @@ column name | data type | details
 
 * foreign key `product_id`
 * foreign key `category_id`
-***
+
 
 
 ## `categories`
@@ -98,4 +98,3 @@ column name | data type | details
 * has_many product_category
 * has_many products through product category
 * `belongs_to products`
-***
