@@ -12,5 +12,7 @@
   + `ProductShow`
 + `/products/:categoryName`
   + `categoryIndex`
++ `/products/:categoryName/:subcategoryName`
+  + `categoryIndex`
 + `/cart`
   + `cartIndex`
