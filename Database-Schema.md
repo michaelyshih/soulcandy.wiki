@@ -51,7 +51,7 @@ column name | data type | details
 `updated_at` | datetime | not null
 
 * has_many reviews
-* has_many carts 
+* has_many cart_items
 * has_many product_category
 * has_many categories through product_category
 
