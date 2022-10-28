@@ -39,9 +39,14 @@ column name | data type | details
 column name | data type | details
 -- | -- | --
 `id` | integer | not null, primary key
-`name` | integer | not null
+`name` | string | not null
 `price`  | float | not null
+`color` | string | not null
 `details` | string | not null
+`wired` | boolean | not null 
+`gaming` | boolean | not null 
+`headset` | boolean | not null 
+`accessory` | boolean | not null 
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
