@@ -8,7 +8,7 @@
 + `/products`
   + `ProductIndex`
   + `ProductIndexItem`
-+ `/products/:productId`
++ `/products/:productName`
   + `ProductShow`
 + `/products/:categoryName`
   + `categoryIndex`
