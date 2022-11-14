@@ -5,26 +5,20 @@
 ### `users`
 * `GET /api/users` - return the user info and/ or cart information 
 * `POST /api/users` - sign up users
-* `PATCH /api/users/:id` - edit user profile/ location
-
 ### `session`
 * `POST /api/session` - login
-* `DELETE /api/session` - log out
-
-### `Events`
-* `GET /api/events` - getting all events by current user location
-* `POST /api/events` - current user creating an event
-* `DELETE /api/events/:id` - removing the created event
-* `PATCH/PUT /api/events/:id` - edit the details of event
- 
-### `guest-reivews`
-* `GET /api/guest-reivews` - getting all reviews of a product
-* `POST /api/guest-reivews` - adding a review to a product
-* `DELETE /api/guest-reivews/:id` - removing reviews from a product
-* `PATCH/PUT /api/guest-reivews/:id` - edit a review if you are the right user 
+* `DELETE /api/session` - logoout
+### `products` 
+* `GET /api/products/:id` - getting specific information on a specific product 
+* `GET /api/products` - getting specific information on all products by category
+### `cart_items`
+* `GET /api/cart_items` - getting all items in the cart 
+* `POST /api/cart_items` - adding items into the cart  
+* `DELETE /api/cart_items/:id` - removing items from cart
+* `PATCH/PUT /api/cart_items/:id` - edit the amount on a specific item  
+### `reivews`
+* `GET /api/product/reivews` - getting all reviews of a product
+* `POST /api/product/reivews` - adding a review to a product
+* `DELETE /api/product/reivews/:id` - removing reviews from a product
+* `PATCH/PUT /api/product/reivews/:id` - edit a review if you are the right user 
   
-### `host-reivews`
-* `GET /api/host-reivews` - getting all reviews of a product
-* `POST /api/host-reivews` - adding a review to a product
-* `DELETE /api/host-reivews/:id` - removing reviews from a product
-* `PATCH/PUT /api/host-reivews/:id` - edit a review if you are the right user 
